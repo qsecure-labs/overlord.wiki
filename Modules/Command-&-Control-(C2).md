@@ -12,10 +12,10 @@ Creates a C2 server of the provider of choice on the cloud. The types available 
 |`tools`   	  |No   	    |Tools to be installed on instance creation.   	            |
 
 * The distros currently supported are:
-   * AWS: debian,ubuntu,kali - To make kali and ubuntu work you should visit the following links on the AWS marketplace and subscribe to the specified distros:
+   * AWS: debian, ubuntu, kali - To make kali and ubuntu work you should visit the following links on the AWS marketplace and subscribe to the specified distros:
       * https://aws.amazon.com/marketplace/server/procurement?productId=8b7fdfe3-8cd5-43cc-8e5e-4e0e7f4139d5
       * https://aws.amazon.com/marketplace/server/procurement?productId=aced0818-eef1-427a-9e04-8ba38bada306 
-   * Digitalocean: debian,ubuntu
+   * Digitalocean: debian, ubuntu
 
 * The tools which are currently available for automatic installation on the C2 servers are the following:
    * metasploit
