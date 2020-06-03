@@ -2,4 +2,4 @@ This tool provides a python-based console CLI which is used to build Red Teaming
 
 A demo infrastructure was set up in our blog post https://blog.qsecure.com.cy/posts/overlord/ .
 
-It was only tested on Kali Linux but it probably work on all Linux x64 systems.
+It was tested on Kali Linux and Ubuntu but it should work on all Linux x64 systems.
