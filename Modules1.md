@@ -1,2 +1,0 @@
-## [c2](https://github.com/qsecure-labs/overlord/wiki/Command-&-Control-(C2))
-## [dns_records](https://github.com/qsecure-labs/overlord/wiki/DNS-records)
