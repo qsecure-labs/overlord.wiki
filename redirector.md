@@ -1,4 +1,6 @@
-Creates a redirector server for another module (e.g. redirector for the C2 servers, for gophish etc.) of the provider of choice on the cloud. The types availalbe are HTTP/DNS. SSH keys for each instance will be generated in the ```redbaron/data/ssh_keys``` folder.
+Creates a redirector server for another module (e.g. redirector for the C2 servers, for gophish etc.) of the provider of choice on the cloud. The types available are HTTP/DNS. SSH keys for each instance will be generated in the ```redbaron/data/ssh_keys``` folder.
+
+To create a redirector to connect to an internal unroutable machine, the `localhost` value can be used on the redirector_id variable. The redirector creates a loopback TCP or UDP connection. Autossh is used to tunnel the traffic to the unroutable machine.
 
 |Variable   	  |Required   |Description   	                                            |
 |---	          |---	      |---	                                                      |
@@ -7,4 +9,4 @@ Creates a redirector server for another module (e.g. redirector for the C2 serve
 |`provider`   	|Yes   	    |Provider to be used   	                                    |
 |`region`   	  |Yes   	    |Regions to create server instance   	                      |
 |`size`   	    |Yes   	    |Instance size to launch   	                                |
-|`redirector_id`|Yes   	    |ID of the redirector to set up.                            |
+|`redirector_id`|Yes   	    |ID of the redirector to set up or listen on localhost.                            |
