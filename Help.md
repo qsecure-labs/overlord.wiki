@@ -1,4 +1,3 @@
-# Help
 The help menu can provide additional information about each command.
 ```
 Overlord$> help -v
