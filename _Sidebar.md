@@ -10,3 +10,5 @@
    * [goddady](https://github.com/qsecure-labs/overlord/wiki/godaddy)
    * [ansible](https://github.com/qsecure-labs/overlord/wiki/ansible)
 * [General Notes](https://github.com/qsecure-labs/overlord/wiki/General-Notes)
+   * [Help](https://github.com/qsecure-labs/overlord/wiki/Help)
+
