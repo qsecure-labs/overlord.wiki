@@ -3,7 +3,7 @@
 # Installation and Configuration
 * [Installation](https://github.com/qsecure-labs/overlord/wiki/Installation)
 * [Documentation](https://github.com/qsecure-labs/overlord/wiki/Documentation)
-   * [Advanced Configuration](https://github.com/qsecure-labs/overlord/wiki/Advanced-Configuration)
+* [Advanced Configuration](https://github.com/qsecure-labs/overlord/wiki/Advanced-Configuration)
 # Modules 
    * [c2](https://github.com/qsecure-labs/overlord/wiki/Command-&-Control-(C2))
    * [dns_records](https://github.com/qsecure-labs/overlord/wiki/DNS-records)
