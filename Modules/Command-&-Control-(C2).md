@@ -21,5 +21,7 @@ Creates a C2 server of the provider of choice on the cloud. The types available 
    * metasploit
    * empire
    * dnscat2
+   * silenttrinity
+   * godoh
    * cobaltstrike (The `CSTRIKE_KEY` variable has to be set in the  `./redbaron/data/scripts/tools/cobaltstrike.sh` script)
    * The PenTesters Framework `(PTF)` (A library of penetration testing tools. You can modify what  you  want to install by changing the  `./redbaron/data/scripts/tools/ptf.sh` script. For more information about  the  project visit: https://github.com/trustedsec/ptf)
