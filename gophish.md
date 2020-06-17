@@ -1,4 +1,4 @@
-Creates a gophish server of the provider of choice on the cloud. SSH keys for each instance will be generated in the ```redbaron/data/ssh_keys``` folder.
+Creates a gophish server of the provider of choice on the cloud.
 
 |Variable   	  |Required     |Description   	                                            |
 |---	          |---	        |---	                                                    |

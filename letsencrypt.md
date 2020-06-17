@@ -1,4 +1,4 @@
-Creates a Let's Encrypt TLS certificate for the specified domain using the DNS challenge. It stores the certificates on the ```redbaron/data/certificates``` or if it is a web server it runs certbort on the server.
+Creates a Let's Encrypt TLS certificate for the specified domain using the DNS challenge.
 
 |Variable   	|Required   |Description   	                                            |
 |---	        |---	    |---	                                                    |

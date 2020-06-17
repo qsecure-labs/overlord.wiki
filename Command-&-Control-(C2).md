@@ -1,4 +1,4 @@
-Creates a C2 server of the provider of choice on the cloud. The types available are HTTP/DNS. SSH keys for each instance will be generated in the ```redbaron/data/ssh_keys``` folder.
+Creates a C2 server of the provider of choice on the cloud. The types available are HTTP/DNS.
 
 |Variable   	|Required    |Description   	                                            |
 |---	         |---	       |---	                                                        |

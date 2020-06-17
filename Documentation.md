@@ -1,9 +1,19 @@
 ## Projects
-Overlord has build in functionality for project management. From the cli you can manage each project by loading the configuration file with the `load` command. When you deploy the project again, the modifications will be pushed to the providers. For more information visit the [Help](#help).
+Overlord has build in functionality for project management. From the cli you can manage each project by loading the configuration file with the `load` command. When you deploy the project again, the modifications will be pushed to the providers. It does so by creating a directory under the ```projects``` folder.
+
+### SSH Keys
+Each time a new instance is created, SSH keys are generated. They are stored in the project directory under the ```ssh_keys``` folder. 
+
+### Let's Encrypt Certificates
+When a new certificate is created for the c2 or gophish, the are stored in the project directory under the ```certificates``` folder.
+
+For more information visit the [Help](#help).
+
 ## Supported Providers
   - Digital Ocean
   - AWS
   - Godaddy
+
 ## Variables
 The `set` command can be used to initialize the API keys to communicate with the providers. The  domains variable can be used  to add domain names into the overlord project.
 ```
