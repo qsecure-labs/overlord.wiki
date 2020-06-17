@@ -8,11 +8,13 @@ A demo infrastructure was set up in our blog post https://blog.qsecure.com.cy/po
 
 It was tested on Kali Linux and Ubuntu and Ubuntu WSL2 but it should work on all Linux x64 systems.
 
+# Overview
 * [Home](https://github.com/qsecure-labs/overlord/wiki)
-* [General Notes](https://github.com/qsecure-labs/overlord/wiki/General-Notes)
+# Installation and Configuration
+* [Installation](https://github.com/qsecure-labs/overlord/wiki/Installation)
+* [Documentation](https://github.com/qsecure-labs/overlord/wiki/Documentation)
    * [Advanced Configuration](https://github.com/qsecure-labs/overlord/wiki/Advanced-Configuration)
-   * [Help](https://github.com/qsecure-labs/overlord/wiki/Help)
-* Modules 
+# Modules 
    * [c2](https://github.com/qsecure-labs/overlord/wiki/Command-&-Control-(C2))
    * [dns_records](https://github.com/qsecure-labs/overlord/wiki/DNS-records)
    * [gophish](https://github.com/qsecure-labs/overlord/wiki/gophish)
