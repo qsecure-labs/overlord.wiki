@@ -11,4 +11,4 @@ Overlord identifies all the playbooks from the `overlord/redbaron/data/playbooks
 ## Playbook Examples
 Examples of playbooks can be found in this [repo](https://github.com/Sikkis/overlord-extensions). 
 
-The (user management extension)[https://github.com/Sikkis/overlord-extensions/blob/master/user-management/README.md] creates two users with sudo privileges, uploads their public keys and enables terminal logging for bash and tmux sessions.
+The [user management extension](https://github.com/Sikkis/overlord-extensions/blob/master/user-management/README.md) creates two users with sudo privileges, uploads their public keys and enables terminal logging for bash and tmux sessions.
