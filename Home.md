@@ -22,3 +22,6 @@ It was tested on Kali Linux and Ubuntu and Ubuntu WSL2 but it should work on all
    * [webserver](https://github.com/qsecure-labs/overlord/wiki/webserver)
    * [goddady](https://github.com/qsecure-labs/overlord/wiki/godaddy)
    * [ansible](https://github.com/qsecure-labs/overlord/wiki/ansible)
+
+# Disclaimer
+Overlord comes without warranty and is meant to be used by penetration testers during approved red teaming assessments and/or social engineering assessments. Overlord's developers and QSecure decline all responsibility in case the tool is used for malicious purposes or in any illegal context.
