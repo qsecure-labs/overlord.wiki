@@ -1,2 +1,0 @@
-# Disclaimer
-Overlord comes without warranty and is meant to be used by penetration testers during approved red teaming assessments and/or social engineering assessments. Overlord's developers and QSecure decline all responsibility in case the tool is used for malicious purposes or in any illegal context.
