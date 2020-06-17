@@ -83,10 +83,15 @@ positional arguments:
 optional arguments:
   -h, --help  show this help message and exit
 ```
-# RedBaron
-**Red Baron only supports Terraform version 0.11 and will only work on Linux x64 systems. We will try to update it to support newer versions as well on a later phase.** 
-
-For more information on how to modify the terraform modules and about the Red Baron project visit the following [Link](https://github.com/byt3bl33d3r/Red-Baron).
+# Further Reading
+This project could not be created without the awesome work for Marcello Salvati [@byt3bl33d3r](https://twitter.com/byt3bl33d3r) with the [RedBaron](https://github.com/byt3bl33d3r/Red-Baron) Project.
+That is the reason why we are referencing the name of RedBaron on our  project as well. The scripts however were modified and upgraded to support the latest version of terraform (v12.26).
+ 
+For more information about the terraform implementation of the project, or for general red team concepts you can read the following blogposts:
+1. [RedBaron](https://github.com/byt3bl33d3r/Red-Baron) 
+2. [@_RastaMouse's](https://twitter.com/_RastaMouse) two serie's blogpost on 'Automated Red Team Infrastructure Deployment with Terraform' Part [1](https://rastamouse.me/2017/08/automated-red-team-infrastructure-deployment-with-terraform---part-1/) and [2](https://rastamouse.me/2017/09/automated-red-team-infrastructure-deployment-with-terraform---part-2/)
+3. [@bluscreenofjeff's](https://twitter.com/bluscreenofjeff) with his amazing Wiki on [Read Team Infrastucture](https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki)
+4. [@spotheplanet's](https://ired.team/offensive-security/red-team-infrastructure) blog post on Red team infrastructure
 
 ## Notes
 ### Firewall rules

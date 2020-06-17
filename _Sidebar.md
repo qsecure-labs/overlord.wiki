@@ -14,5 +14,3 @@
    * [webserver](https://github.com/qsecure-labs/overlord/wiki/webserver)
    * [goddady](https://github.com/qsecure-labs/overlord/wiki/godaddy)
    * [ansible](https://github.com/qsecure-labs/overlord/wiki/ansible)
-
-
