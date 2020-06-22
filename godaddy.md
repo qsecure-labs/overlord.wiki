@@ -1,7 +1,7 @@
 Redirects the nameservers from Godaddy to another provider (AWS, DigitalOcean)
 Godaddy some times needs time to change the NS records of a specific domain. 
 
-**Note:** For this module to work, the nameservers of the specified domain _must_ be GoDaddy's default ones. If they are already pointed elsewhere, the plugin will not be able to find the record.
+**Note:** For this module to work, the nameservers of the specified domain **_must_** be GoDaddy's default ones. If they are already pointed elsewhere, the plugin will not be able to find the record.
 
 # Arguments
 
