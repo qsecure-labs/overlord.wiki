@@ -1,5 +1,8 @@
 Redirects the nameservers from Godaddy to another provider (AWS, DigitalOcean)
-Godaddy some times needs time to change the NS records of a specific domain. This is causing an issue on Overlord failing to execute the godaddy plugin. After the NS records are updated on Goddady it would automatically be fixed.
+Godaddy some times needs time to change the NS records of a specific domain. 
+
+**Note:** For this module to work, the nameservers of the specified domain _must_ be GoDaddy's default ones. If they are already pointed elsewhere, the plugin will not be able to find the record.
+
 # Arguments
 
 | Name                      | Required | Description                            |
